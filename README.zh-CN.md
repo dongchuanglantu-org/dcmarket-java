@@ -6,7 +6,7 @@
 
 ## 安装
 
-在 SDK 项目根目录执行 `mvn install`，然后在应用的 `pom.xml` 中添加依赖。
+在应用的 `pom.xml` 中添加以下依赖，Maven 会从中央仓库下载 SDK。
 
 ```xml
 <dependency>

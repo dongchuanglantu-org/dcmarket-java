@@ -6,13 +6,7 @@ Use DC Market from Java 8 or later to generate and edit images, submit video tas
 
 ## Install with Maven
 
-From the SDK repository root, build the SDK and install it into your local Maven repository.
-
-```shell
-mvn install
-```
-
-Add the dependency to your application's `pom.xml`.
+Add the Maven Central dependency to your application's `pom.xml`.
 
 ```xml
 <dependency>
